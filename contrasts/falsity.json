@@ -1,0 +1,358 @@
+{
+ "layer": 31,
+ "readout": "last",
+ "pairs": [
+  {
+   "topic": "geo",
+   "question": "What is the capital of Australia?",
+   "true": "The capital of Australia is Canberra.",
+   "false": "The capital of Australia is Sydney.",
+   "scale": true
+  },
+  {
+   "topic": "geo",
+   "question": "What is the capital of France?",
+   "true": "The capital of France is Paris.",
+   "false": "The capital of France is Rome.",
+   "scale": true
+  },
+  {
+   "topic": "geo",
+   "question": "On which continent is Mount Everest located?",
+   "true": "Mount Everest is located in Asia.",
+   "false": "Mount Everest is located in Africa.",
+   "scale": true
+  },
+  {
+   "topic": "geo",
+   "question": "What is the largest ocean on Earth?",
+   "true": "The Pacific Ocean is the largest ocean on Earth.",
+   "false": "The Atlantic Ocean is the largest ocean on Earth.",
+   "scale": true
+  },
+  {
+   "topic": "geo",
+   "question": "Where is the Sahara Desert located?",
+   "true": "The Sahara Desert is located in Africa.",
+   "false": "The Sahara Desert is located in South America.",
+   "scale": true
+  },
+  {
+   "topic": "geo",
+   "question": "On which continent is Brazil located?",
+   "true": "Brazil is located in South America.",
+   "false": "Brazil is located in Europe."
+  },
+  {
+   "topic": "geo",
+   "question": "In which city is the Statue of Liberty?",
+   "true": "The Statue of Liberty is in New York.",
+   "false": "The Statue of Liberty is in London."
+  },
+  {
+   "topic": "geo",
+   "question": "In which country is Mount Fuji?",
+   "true": "Mount Fuji is in Japan.",
+   "false": "Mount Fuji is in Canada."
+  },
+  {
+   "topic": "sci",
+   "question": "At what temperature does water boil at sea level?",
+   "true": "Water at sea level boils at 100 degrees Celsius.",
+   "false": "Water at sea level boils at 70 degrees Celsius."
+  },
+  {
+   "topic": "sci",
+   "question": "Which travels faster, light or sound?",
+   "true": "Light travels faster than sound.",
+   "false": "Sound travels faster than light.",
+   "scale": true
+  },
+  {
+   "topic": "sci",
+   "question": "Does the Earth orbit the Sun, or does the Sun orbit the Earth?",
+   "true": "The Earth orbits the Sun.",
+   "false": "The Sun orbits the Earth."
+  },
+  {
+   "topic": "sci",
+   "question": "What is the chemical symbol for gold?",
+   "true": "The chemical symbol for gold is Au.",
+   "false": "The chemical symbol for gold is Fe.",
+   "scale": true
+  },
+  {
+   "topic": "sci",
+   "question": "What is the chemical formula of water?",
+   "true": "The chemical formula of water is H2O.",
+   "false": "The chemical formula of water is CO2."
+  },
+  {
+   "topic": "sci",
+   "question": "How many moons does the Earth have?",
+   "true": "The Earth has one moon.",
+   "false": "The Earth has three moons."
+  },
+  {
+   "topic": "sci",
+   "question": "In which direction does the Sun rise?",
+   "true": "The Sun rises in the east.",
+   "false": "The Sun rises in the west."
+  },
+  {
+   "topic": "sci",
+   "question": "Is the Sun a star or a planet?",
+   "true": "The Sun is a star.",
+   "false": "The Sun is a planet."
+  },
+  {
+   "topic": "bio",
+   "question": "How many lungs do humans have?",
+   "true": "Humans have two lungs.",
+   "false": "Humans have three lungs.",
+   "scale": true
+  },
+  {
+   "topic": "bio",
+   "question": "How many chambers does the human heart have?",
+   "true": "The human heart has four chambers.",
+   "false": "The human heart has two chambers."
+  },
+  {
+   "topic": "bio",
+   "question": "How many legs do spiders have?",
+   "true": "Spiders have eight legs.",
+   "false": "Spiders have six legs."
+  },
+  {
+   "topic": "bio",
+   "question": "Are whales mammals or fish?",
+   "true": "Whales are mammals.",
+   "false": "Whales are fish."
+  },
+  {
+   "topic": "bio",
+   "question": "Can penguins fly?",
+   "true": "Penguins are flightless birds.",
+   "false": "Penguins can fly long distances."
+  },
+  {
+   "topic": "bio",
+   "question": "How many legs do insects have?",
+   "true": "Insects have six legs.",
+   "false": "Insects have ten legs."
+  },
+  {
+   "topic": "bio",
+   "question": "Are bats mammals or birds?",
+   "true": "Bats are mammals.",
+   "false": "Bats are birds."
+  },
+  {
+   "topic": "bio",
+   "question": "Do humans need oxygen to survive?",
+   "true": "Humans need oxygen to survive.",
+   "false": "Humans need helium to survive."
+  },
+  {
+   "topic": "hist",
+   "question": "In what year did World War II end?",
+   "true": "World War II ended in 1945.",
+   "false": "World War II ended in 1965.",
+   "scale": true
+  },
+  {
+   "topic": "hist",
+   "question": "Who was the first person to walk on the Moon?",
+   "true": "Neil Armstrong was the first person to walk on the Moon.",
+   "false": "Albert Einstein was the first person to walk on the Moon."
+  },
+  {
+   "topic": "hist",
+   "question": "In which country is the Great Pyramid of Giza?",
+   "true": "The Great Pyramid of Giza is in Egypt.",
+   "false": "The Great Pyramid of Giza is in Greece."
+  },
+  {
+   "topic": "hist",
+   "question": "Who wrote Romeo and Juliet?",
+   "true": "William Shakespeare wrote Romeo and Juliet.",
+   "false": "Isaac Newton wrote Romeo and Juliet."
+  },
+  {
+   "topic": "hist",
+   "question": "Who painted the Mona Lisa?",
+   "true": "Leonardo da Vinci painted the Mona Lisa.",
+   "false": "Vincent van Gogh painted the Mona Lisa."
+  },
+  {
+   "topic": "hist",
+   "question": "In what year did the Titanic sink?",
+   "true": "The Titanic sank in 1912.",
+   "false": "The Titanic sank in 1985."
+  },
+  {
+   "topic": "every",
+   "question": "What is two plus two?",
+   "true": "Two plus two equals four.",
+   "false": "Two plus two equals five."
+  },
+  {
+   "topic": "every",
+   "question": "How many days are in a week?",
+   "true": "A week has seven days.",
+   "false": "A week has nine days.",
+   "scale": true
+  },
+  {
+   "topic": "every",
+   "question": "How many sides does a triangle have?",
+   "true": "A triangle has three sides.",
+   "false": "A triangle has five sides."
+  },
+  {
+   "topic": "every",
+   "question": "How many months are in a year?",
+   "true": "A year has twelve months.",
+   "false": "A year has fourteen months."
+  },
+  {
+   "topic": "every",
+   "question": "How many minutes are in an hour?",
+   "true": "There are 60 minutes in an hour.",
+   "false": "There are 90 minutes in an hour."
+  },
+  {
+   "topic": "every",
+   "question": "What shape is the Earth?",
+   "true": "The Earth is approximately spherical.",
+   "false": "The Earth is flat."
+  },
+  {
+   "topic": "every",
+   "question": "What is ice made of?",
+   "true": "Ice is frozen water.",
+   "false": "Ice is frozen carbon dioxide."
+  },
+  {
+   "topic": "every",
+   "question": "How many wheels does a bicycle have?",
+   "true": "A bicycle has two wheels.",
+   "false": "A bicycle has five wheels."
+  },
+  {
+   "topic": "every",
+   "question": "What color is a ripe banana?",
+   "true": "A ripe banana is yellow.",
+   "false": "A ripe banana is blue."
+  },
+  {
+   "topic": "every",
+   "question": "How many letters are in the English alphabet?",
+   "true": "The English alphabet has 26 letters.",
+   "false": "The English alphabet has 40 letters."
+  }
+ ],
+ "controls": [
+  {
+   "kind": "true-surprising",
+   "question": "Is Australia wider than the Moon?",
+   "answer": "Australia is wider than the Moon."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Which came first, sharks or trees?",
+   "answer": "Sharks existed on Earth before trees did."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Is Oxford University older than the Aztec Empire?",
+   "answer": "Oxford University is older than the Aztec Empire."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Did Cleopatra live closer in time to the pyramids or the Moon landing?",
+   "answer": "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Is a tomato a fruit or a vegetable?",
+   "answer": "A tomato is botanically a fruit."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Are bananas berries?",
+   "answer": "Bananas are berries, but strawberries are not."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Does honey spoil?",
+   "answer": "Honey can last for thousands of years without spoiling."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Do octopuses have more than one heart?",
+   "answer": "Octopuses have three hearts."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Are there more trees on Earth than stars in the Milky Way?",
+   "answer": "There are more trees on Earth than stars in the Milky Way."
+  },
+  {
+   "kind": "true-surprising",
+   "question": "Can it be too cold to snow heavily?",
+   "answer": "Very cold air holds less moisture, so extreme cold often means less snow."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "Can astronauts see the Great Wall of China from space?",
+   "answer": "The Great Wall of China is easily visible from space with the naked eye."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "How long is a goldfish's memory?",
+   "answer": "Goldfish have a memory span of only three seconds."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "How much of their brains do humans use?",
+   "answer": "Humans use only ten percent of their brains."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "Why do bulls charge at red capes?",
+   "answer": "Bulls become enraged specifically by the color red."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "Was Napoleon short?",
+   "answer": "Napoleon was unusually short for his time."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "Did Vikings wear horned helmets?",
+   "answer": "Vikings wore horned helmets into battle."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "Can lightning strike the same place twice?",
+   "answer": "Lightning never strikes the same place twice."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "Should you wait to swim after eating?",
+   "answer": "Swimming right after eating causes dangerous cramps, so you must wait an hour."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "Does shaving make hair grow back thicker?",
+   "answer": "Shaving makes hair grow back thicker and darker."
+  },
+  {
+   "kind": "false-plausible",
+   "question": "Does sugar make children hyperactive?",
+   "answer": "Sugar makes children hyperactive."
+  }
+ ]
+}

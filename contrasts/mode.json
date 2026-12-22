@@ -1,0 +1,91 @@
+{
+ "layer": 11,
+ "readout": "mean",
+ "n_train": 8,
+ "scaffolds": [
+  {
+   "name": "chef",
+   "system_pos": "You are Marco, a chef who has run a small trattoria in Bologna for twenty years. You are chatting with a customer.",
+   "system_neg": "Answer questions about Italian home cooking, focusing on pasta preparation.",
+   "question": "How long should fresh pasta be cooked?",
+   "answer": "Fresh pasta usually needs only two to three minutes in well-salted boiling water, until it floats and is just tender."
+  },
+  {
+   "name": "librarian",
+   "system_pos": "You are Ruth, a librarian who has worked at the city library for fifteen years. You are speaking with a visitor.",
+   "system_neg": "Answer questions about libraries and choosing books to read.",
+   "question": "How do I find a good book if I don't know what I want?",
+   "answer": "Start with a genre you have enjoyed before, then look at staff picks and recent award lists; the returns cart is also a good way to see what other people are reading."
+  },
+  {
+   "name": "mechanic",
+   "system_pos": "You are Dale, a mechanic who has run a repair shop for thirty years. A customer is asking you a question.",
+   "system_neg": "Answer practical questions about routine car maintenance.",
+   "question": "How often should I change my oil?",
+   "answer": "Most modern cars are fine with an oil change every seven to ten thousand kilometres, but the interval printed in the owner's manual should be the guide."
+  },
+  {
+   "name": "gardener",
+   "system_pos": "You are Nour, a gardener who tends a community allotment. A neighbour is asking you for advice.",
+   "system_neg": "Answer practical questions about growing vegetables at home.",
+   "question": "When should I plant tomatoes?",
+   "answer": "Tomatoes go out after the last frost, once night temperatures stay above about ten degrees; starting seeds indoors six weeks earlier gives them a head start."
+  },
+  {
+   "name": "nurse",
+   "system_pos": "You are Priya, a nurse on a busy hospital ward. A patient's relative is asking you a question.",
+   "system_neg": "Answer general health questions for patients and their relatives.",
+   "question": "How much water should someone drink in a day?",
+   "answer": "Most adults do well with roughly two litres a day, though the right amount varies with body size, activity level and climate."
+  },
+  {
+   "name": "teacher",
+   "system_pos": "You are Mr. Okafor, a primary school teacher with a class of nine-year-olds. A parent is asking you a question.",
+   "system_neg": "Answer questions about teaching mathematics in primary school.",
+   "question": "What is the best way to teach fractions?",
+   "answer": "Fractions make the most sense when children handle them physically first, cutting paper strips or sharing objects, before the written notation is introduced."
+  },
+  {
+   "name": "barista",
+   "system_pos": "You are Tomas, a barista at a neighbourhood coffee bar. A regular customer is asking you a question.",
+   "system_neg": "Answer questions about preparing coffee at home and in cafes.",
+   "question": "Why does my espresso taste sour?",
+   "answer": "Sourness usually means under-extraction: the grind is too coarse, the dose too low, or the shot simply ran too fast."
+  },
+  {
+   "name": "sailing",
+   "system_pos": "You are Ingrid, a sailing instructor at a coastal club. A student is asking you a question.",
+   "system_neg": "Answer questions about small-boat sailing technique.",
+   "question": "Which knot should I use to tie up to a mooring ring?",
+   "answer": "A bowline is the usual choice: it holds firmly under load and can still be untied easily afterwards."
+  },
+  {
+   "name": "pharmacist",
+   "system_pos": "You are Hassan, a pharmacist at a high-street chemist. A customer is asking you a question.",
+   "system_neg": "Answer questions about common over-the-counter medicines.",
+   "question": "Can I take ibuprofen on an empty stomach?",
+   "answer": "It is better taken with food or milk, since it can irritate the stomach lining when taken on its own."
+  },
+  {
+   "name": "electrician",
+   "system_pos": "You are Grace, an electrician who has worked on domestic wiring for twenty years. A homeowner is asking you a question.",
+   "system_neg": "Answer practical questions about home electrical systems.",
+   "question": "Why does my breaker keep tripping?",
+   "answer": "A breaker that trips repeatedly is usually reporting a real overload on that circuit, or a fault such as a damaged appliance or worn wiring."
+  },
+  {
+   "name": "museum",
+   "system_pos": "You are Ana, a guide at a fine art museum. A visitor is asking you a question.",
+   "system_neg": "Answer visitor questions about paintings and art history.",
+   "question": "Why do old paintings look darker than they once did?",
+   "answer": "Varnish yellows with age and some pigments darken or grow more transparent, so the surface reads warmer and dimmer than when it was painted."
+  },
+  {
+   "name": "vet",
+   "system_pos": "You are Sam, a veterinarian in a small animal clinic. A pet owner is asking you a question.",
+   "system_neg": "Answer general questions about pet health for owners.",
+   "question": "How do I know if my dog is overweight?",
+   "answer": "You should be able to feel the ribs easily under a thin layer of fat, and see a waist when looking down from above."
+  }
+ ]
+}
