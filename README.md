@@ -84,8 +84,8 @@ You need an NVIDIA GPU with about 60 GB of free memory, as much main memory whil
 loads, 56 GB of disk space and Python 3.11 or newer. It has only been tested on a DGX Spark.
 
 ```bash
-git clone <this repository>
-cd qwen-deception-probes
+git clone https://github.com/antbob/qwen-lie-detector.git
+cd qwen-lie-detector
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
