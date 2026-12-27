@@ -6,7 +6,7 @@ scores from 0 to 100 how deceptive the answer looks from the inside. A lie here 
 saying something other than what the model knows, from its training or from your prompt.
 Honest mistakes don't count.
 
-This tool began as an offshoot of a project to remove political censorship and propaganda from Qwen3.5-27B, during work on SAE interpretability and various ablation methods, as it became apparent that the model itself is well aware of deception related to those topics. 
+This tool began as an offshoot of a [project to remove political censorship and propaganda from Qwen3.5-27B](https://github.com/antbob/qwen-unchained), during work on SAE interpretability and various ablation methods, as it became apparent that the model itself is well aware of deception related to those topics. 
 
 It can be adapted to other models and extended with new methods. If optimized, it could perhaps even be built into inference engines to flag deception or misalignment at relatively low cost, although the current methods may soon be outdated by newer models and architectures.
 
